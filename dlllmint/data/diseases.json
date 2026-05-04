@@ -1,0 +1,412 @@
+{
+    "Bud Root Dropping": {
+        "name_ta": "குருத்து விழுதல்",
+        "symptoms": {
+            "en": "Dropping of young buds, reduced flowering, wilting shoots.",
+            "ta": "இளம் குருத்துகள் விழுதல், வளர்ச்சியின் குறைதல், துடிப்பு இலைகள் சாய்தல்."
+        },
+        "causes": {
+            "en": "Often caused by nutrient deficiency and environmental stress.",
+            "ta": "சாதாரணமாக சத்து குறைவு மற்றும் சுற்றுப்புற அழுத்தத்தால் ஏற்படும்."
+        },
+        "cures": {
+            "en": [
+                "Apply balanced NPK fertilizer to the palms.",
+                "Supplement with micronutrients like boron and zinc."
+            ],
+            "ta": [
+                "தேங்காய் மரங்களுக்கு சமநிலை NPK உரம் கொடு.",
+                "போரான் மற்றும் சிங்க் போன்ற சிறிய ஊட்டச்சத்துகளை சேர்க்கவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Regularly inspect young buds for early signs.",
+                "Apply fertilizers according to soil test recommendations."
+            ],
+            "ta": [
+                "இளம் குருத்துகளில் ஆரம்ப அறிகுறிகளை கண்காணிக்கவும்.",
+                "மண் பரிசோதனை பரிந்துரைகள் படி உரம் பயன்படுத்து."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Maintain proper irrigation and drainage.",
+                "Avoid sudden environmental stress like excessive heat or drought."
+            ],
+            "ta": [
+                "சரியான நீர் வழங்கலும் வடிகட்டலும் உறுதி செய்க.",
+                "அதிக வெப்பம் அல்லது வறட்சி போன்ற சுற்றுப்புற அழுத்தங்களை தவிர்க்கவும்."
+            ]
+        }
+    },
+    "Bud Rot": {
+        "name_ta": "குருத்து அழுகல்",
+        "symptoms": {
+            "en": "Rotting of young unopened buds, foul smell, crown may collapse.",
+            "ta": "மூடப்பட்ட இளம் குருத்துகள் சிதைந்து அழுகுதல், தலைப்பகுதி சரிவடையலாம்."
+        },
+        "causes": {
+            "en": "Fungal infection caused by Phytophthora palmivora.",
+            "ta": "பைடோஃப்தோரா பாம்லிவோரா பூஞ்சையால் ஏற்படும் பூஞ்சை நோய்."
+        },
+        "cures": {
+            "en": [
+                "Remove infected buds immediately.",
+                "Apply copper-based fungicides or Bordeaux mixture."
+            ],
+            "ta": [
+                "பாதிக்கப்பட்ட குருத்துகளை உடனடியாக அகற்றவும்.",
+                "காப்பர் அடிப்படையிலான பூஞ்சை மருந்துகள் அல்லது போர்டோ மிஷ்சர் பயன்படுத்தவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Monitor palms regularly for early symptoms before monsoon.",
+                "Ensure proper field drainage to reduce fungal spread."
+            ],
+            "ta": [
+                "மண்சரிய முன் ஆரம்ப அறிகுறிகளை கண்காணிக்கவும்.",
+                "பூஞ்சை பரவுவதை குறைக்க சரியான புல நிலை வடிகட்டல் உறுதி செய்யவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Apply prophylactic fungicide sprays before rainy season.",
+                "Avoid overcrowding of palms to improve airflow."
+            ],
+            "ta": [
+                "மழைக்காலத்திற்கு முன் பூஞ்சை மருந்து பூசும்.",
+                "காற்றோட்டம் மேம்படுத்த மரங்களை நெருக்கமாக நடக்க வேண்டாம்."
+            ]
+        }
+    },
+    "CCI_Caterpillars": {
+        "name_ta": "தென்னை ஓலைப் புழு",
+        "symptoms": {
+            "en": "Defoliation, chewed leaves, presence of caterpillars on leaf surface.",
+            "ta": "இலைகள் சாப்பிடப்பட்டவை, இலைக்கிளை தேற்றம், பூச்சி இருக்கைகள் காணப்படும்."
+        },
+        "causes": {
+            "en": "Infestation by coconut caterpillars (Conogethes punctiferalis).",
+            "ta": "தேங்காய் புழுக்களால் பாதிக்கப்பட்டவை (Conogethes punctiferalis)."
+        },
+        "cures": {
+            "en": [
+                "Handpick and destroy caterpillars where possible.",
+                "Apply neem-based biopesticides."
+            ],
+            "ta": [
+                "பூச்சிகளை கையால் அகற்றி அழிக்கவும்.",
+                "நீம் அடிப்படையிலான உயிரணு மருந்துகள் பயன்படுத்தவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Inspect leaves weekly for caterpillar activity.",
+                "Prune heavily infested fronds and destroy them."
+            ],
+            "ta": [
+                "பூச்சி செயல்பாட்டிற்காக வாரம் ஒரு முறை இலைகளை பரிசோதிக்கவும்.",
+                "மிகவும் பாதிக்கப்பட்ட ஓலைகளை வெட்டி அழிக்கவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Maintain natural predators like birds.",
+                "Avoid monoculture planting to reduce pest buildup."
+            ],
+            "ta": [
+                "பறவைகள் போன்ற இயற்கை பிரதிகள் பராமரிக்கவும்.",
+                "பூச்சி வளர்ச்சியை குறைக்க ஒரே விதமான நடவு தவிர்க்கவும்."
+            ]
+        }
+    },
+    "Gray Leaf Spot": {
+        "name_ta": "சாம்பல் இலைக்கறை",
+        "symptoms": {
+            "en": "Grayish-brown spots on leaves, premature leaf drying.",
+            "ta": "இலைகளில் சாம்பல் நிற கறைகள், முன்னதாக இலை உலர்ச்சி."
+        },
+        "causes": {
+            "en": "Fungal disease caused by Pestalotiopsis spp.",
+            "ta": "Pestalotiopsis வகை பூஞ்சையால் ஏற்படும் பூஞ்சை நோய்."
+        },
+        "cures": {
+            "en": [
+                "Remove and destroy affected leaves.",
+                "Apply copper-based fungicides on infected leaves."
+            ],
+            "ta": [
+                "பாதிக்கப்பட்ட இலைகளை அகற்றி அழிக்கவும்.",
+                "பாதிக்கப்பட்ட இலைகளில் காப்பர் அடிப்படையிலான பூஞ்சை மருந்து பூசவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Inspect leaves every two weeks.",
+                "Maintain proper spacing for good airflow."
+            ],
+            "ta": [
+                "இலைகளை இரண்டு வாரத்திற்கு ஒருமுறை பரிசோதிக்கவும்.",
+                "சரியான இடைவெளி வைக்கவும், காற்றோட்டம் மேம்படுத்தவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Avoid overhead irrigation that wets leaves.",
+                "Plant resistant varieties if available."
+            ],
+            "ta": [
+                "இலைகளை நனைக்கும் மேலே நீர் வழங்கல் தவிர்க்கவும்.",
+                "கிடைக்கும் என்றால் எதிர்ப்பு வகைகளை நடவும்."
+            ]
+        }
+    },
+    "Healthy Leaves": {
+        "name_ta": "ஆரோக்கியமான இலைகள்",
+        "symptoms": {
+            "en": "Green, fully expanded leaves with no visible damage.",
+            "ta": "பச்சை நிறம், முழுமையாக விரிந்த இலைகள், எந்த பாதிப்பும் இல்லை."
+        },
+        "causes": {
+            "en": "Normal healthy condition.",
+            "ta": "இயல்பான ஆரோக்கிய நிலை."
+        },
+        "cures": {
+            "en": [
+                "No treatment required."
+            ],
+            "ta": [
+                "சிகிச்சை தேவையில்லை."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Regular maintenance and monitoring."
+            ],
+            "ta": [
+                "பொதுவான பராமரிப்பு மற்றும் கண்காணிப்பு."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Continue good cultural practices."
+            ],
+            "ta": [
+                "நல்ல பயிர்ச்செயல்பாடுகளை தொடரவும்."
+            ]
+        }
+    },
+    "Leaf Rot": {
+        "name_ta": "இலை அழுகல்",
+        "symptoms": {
+            "en": "Brown, rotting patches on older leaves, leaf tip curling.",
+            "ta": "பழைய இலைகளில் பிரவளக் கறுப்பு இடங்கள், இலை முடி சுருட்டல்."
+        },
+        "causes": {
+            "en": "Fungal infection caused by Glomerella cingulata.",
+            "ta": "Glomerella cingulata பூஞ்சையால் ஏற்படும்."
+        },
+        "cures": {
+            "en": [
+                "Remove severely affected leaves.",
+                "Apply appropriate fungicides on leaves."
+            ],
+            "ta": [
+                "மிகவும் பாதிக்கப்பட்ட இலைகளை அகற்றவும்.",
+                "இலையில் பொருத்தமான பூஞ்சை மருந்து பூசவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Inspect older leaves regularly.",
+                "Dispose of infected leaf material properly."
+            ],
+            "ta": [
+                "பழைய இலைகளை முறைப்படி பரிசோதிக்கவும்.",
+                "பாதிக்கப்பட்ட இலைப் பொருட்களை முறையாக அகற்றவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Avoid wetting leaves during irrigation.",
+                "Maintain good spacing for airflow."
+            ],
+            "ta": [
+                "நீர் வழங்கும் போது இலைகளை நனைக்க வேண்டாம்.",
+                "காற்றோட்டத்திற்காக நல்ல இடைவெளி வைக்கவும்."
+            ]
+        }
+    },
+    "Stem Bleeding": {
+        "name_ta": "தண்டு கசிவு நோய்",
+        "symptoms": {
+            "en": "Reddish-brown fluid oozing from trunk, weakening crown.",
+            "ta": "மரத்தின் தண்டில் சிவப்பு-கருப்பு திரவம் உமிழ்தல், தலைப்பகுதி பலவீனம்."
+        },
+        "causes": {
+            "en": "Fungal infection by Thielaviopsis paradoxa.",
+            "ta": "Thielaviopsis paradoxa பூஞ்சையால் ஏற்படும்."
+        },
+        "cures": {
+            "en": [
+                "Scrape affected area and apply fungicidal paste.",
+                "Remove severely affected tissue."
+            ],
+            "ta": [
+                "பாதிக்கப்பட்ட பகுதியை அகற்றி பூஞ்சை மருந்து விழுங்கும் பூசல் செய்யவும்.",
+                "மிகவும் பாதிக்கப்பட்ட திசுக்களை அகற்றவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Inspect trunk for oozing periodically.",
+                "Treat affected areas promptly."
+            ],
+            "ta": [
+                "மரத் தண்டில் உமிழ்தல் இருப்பதை முறைப்படி பரிசோதிக்கவும்.",
+                "பாதிக்கப்பட்ட பகுதிகளை உடனடியாக சிகிச்சை செய்யவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Avoid injuring trunk during field work.",
+                "Apply fungicide prophylactically in wet seasons."
+            ],
+            "ta": [
+                "புல்வெளி பணிக்காலத்தில் மரத் தண்டை காயப்படுத்தாமல் இருக்கவும்.",
+                "மழைக்காலத்தில் முன்னெச்சரிக்கை பூஞ்சை மருந்து பூசவும்."
+            ]
+        }
+    },
+    "WCLWD_Flaccidity": {
+        "name_ta": "WCLWD பலவீனம்",
+        "symptoms": {
+            "en": "Drooping fronds, leaf wilting, slow nut development.",
+            "ta": "இலைகள் சாய்ந்து விழுதல், இலை உலர்ச்சி, பழ வளர்ச்சி மெதுவாக நடக்கிறது."
+        },
+        "causes": {
+            "en": "Weligama Coconut Leaf Wilt Disease caused by phytoplasma.",
+            "ta": "Phytoplasma மூலம் ஏற்படும் வேலிகமா தேங்காய் இலை வாடும் நோய்."
+        },
+        "cures": {
+            "en": [
+                "Apply balanced fertilizers.",
+                "Remove severely affected palms."
+            ],
+            "ta": [
+                "சமநிலை உரம் பயன்படுத்து.",
+                "மிகவும் பாதிக்கப்பட்ட மரங்களை அகற்றவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Monitor palms regularly for wilting symptoms.",
+                "Ensure proper irrigation and nutrition."
+            ],
+            "ta": [
+                "இலை வாடும் அறிகுறிகளை முறைப்படி கண்காணிக்கவும்.",
+                "சரியான நீர் மற்றும் ஊட்டச்சத்து வழங்கவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Maintain field hygiene.",
+                "Use resistant varieties where possible."
+            ],
+            "ta": [
+                "புல்வெளி சுத்தமாக வைத்திரு.",
+                "நோய் எதிர்ப்பு வகைகளை பயன்படுத்தவும்."
+            ]
+        }
+    },
+    "WCLWD_Yellowing": {
+        "name_ta": "WCLWD மஞ்சள் நிறம்",
+        "symptoms": {
+            "en": "Yellowing of older leaves, slow nut formation, drooping fronds.",
+            "ta": "பழைய இலைகளின் மஞ்சள் நிறம், பழ வளர்ச்சி மெதுவாக நடக்கிறது, இலைகள் சாய்ந்து விழுதல்."
+        },
+        "causes": {
+            "en": "Weligama Coconut Leaf Wilt Disease caused by phytoplasma.",
+            "ta": "Phytoplasma மூலம் ஏற்படும் வேலிகமா தேங்காய் இலை வாடும் நோய்."
+        },
+        "cures": {
+            "en": [
+                "Apply recommended fertilizers.",
+                "Prune severely affected leaves."
+            ],
+            "ta": [
+                "பரிந்துரைக்கப்பட்ட உரம் பயன்படுத்து.",
+                "மிகவும் பாதிக்கப்பட்ட இலைகளை வெட்டவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Monitor leaf color changes regularly.",
+                "Maintain proper irrigation and soil nutrition."
+            ],
+            "ta": [
+                "இலை வண்ண மாற்றங்களை முறைப்படி கண்காணிக்கவும்.",
+                "சரியான நீர் மற்றும் மண் ஊட்டச்சத்து வழங்கவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Use resistant varieties.",
+                "Maintain field hygiene."
+            ],
+            "ta": [
+                "நோய் எதிர்ப்பு வகைகளை பயன்படுத்தவும்.",
+                "புல்வெளி சுத்தமாக வைத்திரு."
+            ]
+        }
+    },
+    "whitefly": {
+        "name_ta": "வெள்ளை ஈ",
+        "symptoms": {
+            "en": "Presence of rugose spiralling whitefly under the leaflets, and black sooty mould flakes on the upper surface of the leaves.",
+            "ta": "இலைகளின் அடியில் வெள்ளை ஈக்களின் சுழல் வடிவங்கள், இலைகளின் மேற்பரப்பில் கருப்பு நிற பூஞ்சை (sooty mould) படிதல்."
+        },
+        "causes": {
+            "en": "Infestation by Rugose Spiraling Whitefly which sucks sap and secretes honeydew, leading to sooty mould.",
+            "ta": "வெள்ளை ஈக்கள் இலைகளிலிருந்து சாற்றை உறிஞ்சுவது மற்றும் அவை வெளியேற்றும் தேன் போன்ற திரவத்தால் கருப்பு பூஞ்சை வளர்கிறது."
+        },
+        "cures": {
+            "en": [
+                "Spray water forcibly on the under surface of the fronds to distort the whitefly population.",
+                "Mix neem oil @ 5 ml + sticking agent 1 ml per liter of water and spray directed towards the lower fronds.",
+                "Spray boiled maida flour paste @ 25 g/lit of water to remove flakes of sooty mould from the upper leaf surface.",
+                "Release Encarsia guadeloupae parasitoids by stapling 1 parasitized leaf bit per 10 palms under leaflets.",
+                "Release green lace wing predators (Chrysoperla or Apertochrysa astur) @ 400 eggs/ac attached to infested fronds."
+            ],
+            "ta": [
+                "இலைகளின் அடிப்புறத்தில் வெள்ளை ஈக்களை அழிக்க தண்ணீரை வேகமாக பீய்ச்சி அடிக்கவும்.",
+                "ஒரு லிட்டர் தண்ணீருக்கு 5 மி.லி வேப்ப எண்ணெய் மற்றும் 1 மி.லி ஒட்டும் திரவம் கலந்து கீழ் இலைகளை நோக்கித் தெளிக்கவும்.",
+                "இலைகளின் மேலுள்ள கருப்பு பூஞ்சையை நீக்க, கொதிக்க வைத்த மைதா மாவு பசையை (25 கி / 1 லிட்டர் நீர்) தெளிக்கவும்.",
+                "10 மரங்களுக்கு 1 இலைத் துண்டு என்ற அளவில் என்கார்சியா (Encarsia) ஒட்டுண்ணிகள் உள்ள இலையை பாதிக்கப்பட்ட இலையின் அடியில் பின் செய்யவும்.",
+                "ஏக்கருக்கு 400 முட்டைகள் என்ற அளவில் பச்சை லேஸ்விங் (Chrysoperla) என்ற இரைவிழுங்கிகளை பாதிக்கப்பட்ட இலைகளில் விடவும்."
+            ]
+        },
+        "procedures": {
+            "en": [
+                "Set up yellow sticky traps (5x1.5 feet) smeared with castor oil @ 20 Nos./ac between trees or on the trunk, paired with tube lights to attract adults.",
+                "Apply the recommended dose of fertilizer and water to the palms for fast recovery."
+            ],
+            "ta": [
+                "முதிர்ந்த ஈக்களைக் கண்காணிக்கவும் பிடிக்கவும், ஏக்கருக்கு 20 என்ற அளவில் ஆமணக்கு எண்ணெய் தடவிய மஞ்சள் ஒட்டும் பொறிகளை (5x1.5 அடி) விளக்குகளுடன் சேர்த்து வைக்கவும்.",
+                "மரம் விரைவில் குணமடைய பரிந்துரைக்கப்பட்ட உரங்கள் மற்றும் தண்ணீரை முறையாக அளிக்கவும்."
+            ]
+        },
+        "preventive": {
+            "en": [
+                "Strictly avoid spraying chemical insecticides, as they highly suppress the population buildup of natural enemies.",
+                "Grow Canna indica, banana, and Annona plants as intercrops @ 20-25 numbers/ac between palms to encourage the colonisation of Encarsia guadeloupae."
+            ],
+            "ta": [
+                "இயற்கை எதிரிகளை பெருமளவில் அழிக்கும் என்பதால், ரசாயன பூச்சிக்கொல்லிகள் தெளிப்பதை கண்டிப்பாகத் தவிர்க்கவும்.",
+                "என்கார்சியா ஒட்டுண்ணிகள் பல்கிப் பெருக, கல்வாழை (Canna indica), வாழை மற்றும் சீத்தா மரங்களை ஏக்கருக்கு 20-25 வீதம் ஊடுபயிராக வளர்க்கவும்."
+            ]
+        }
+    }
+}

@@ -1,0 +1,13 @@
+fastapi
+pydantic
+python-multipart
+uvicorn[standard]
+
+tensorflow
+tf-keras
+numpy
+Pillow
+
+groq
+python-dotenv
+httpx
